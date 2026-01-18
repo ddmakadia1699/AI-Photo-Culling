@@ -1,0 +1,7 @@
+# Create .gitignore with these contents:
+__pycache__/
+*.pyc
+venv/
+.env
+*.xlsx
+Bollywood Night-pt1/
